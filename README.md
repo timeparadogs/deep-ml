@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
+**7** solved · 7 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-12-04 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
 | [Transformation Matrix from Basis B to C](https://www.deep-ml.com/problems/27) | easy | 2026-12-04 | [solution](problems/0027-transformation-matrix-from-basis-b-to-c) |
 | [Compute Confusion Matrix with Normalization](https://www.deep-ml.com/problems/193) | medium | 2026-12-04 | [solution](problems/0193-compute-confusion-matrix-with-normalization) |
+| [Fix the Bugs: A Tiny Transformer Language Model and Its Training Loop](https://www.deep-ml.com/problems/2275) | medium | 2026-12-07 | [solution](problems/2275-fix-the-bugs-a-tiny-transformer-language-model-and-its-training-loop) |
 | [Implement Precision-Recall Curve](https://www.deep-ml.com/problems/278) | medium | 2026-12-04 | [solution](problems/0278-implement-precision-recall-curve) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-04 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [IoU and Mean Average Precision for Object Detection](https://www.deep-ml.com/problems/1395) | hard | 2026-12-04 | [solution](problems/1395-iou-and-mean-average-precision-for-object-detection) |

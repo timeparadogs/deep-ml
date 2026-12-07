@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:36:41.233Z",
+  "generated_at": "2026-12-07T23:18:06.032Z",
   "items": {
     "problem:193": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-04T21:36:40.598Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:2275": {
+      "kind": "problem",
+      "id": "2275",
+      "title": "Fix the Bugs: A Tiny Transformer Language Model and Its Training Loop",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/2275",
+      "path": "problems/2275-fix-the-bugs-a-tiny-transformer-language-model-and-its-training-loop",
+      "first_solved_at": "2026-12-07T23:18:05.188Z",
+      "last_pushed_at": "2026-12-07T23:18:05.188Z",
+      "language": "python",
+      "lines": 83
     }
   }
 }
