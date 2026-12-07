@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 7 problems · 0 labs · 0 math · 0 intuition
+**8** solved · 8 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fix the Bugs: A Tiny Transformer Language Model and Its Training Loop](https://www.deep-ml.com/problems/2275) | medium | 2026-12-07 | [solution](problems/2275-fix-the-bugs-a-tiny-transformer-language-model-and-its-training-loop) |
 | [Implement Precision-Recall Curve](https://www.deep-ml.com/problems/278) | medium | 2026-12-04 | [solution](problems/0278-implement-precision-recall-curve) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-04 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
+| [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-07 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [IoU and Mean Average Precision for Object Detection](https://www.deep-ml.com/problems/1395) | hard | 2026-12-04 | [solution](problems/1395-iou-and-mean-average-precision-for-object-detection) |
 
 ---

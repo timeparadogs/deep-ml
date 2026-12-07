@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:18:06.032Z",
+  "generated_at": "2026-12-07T23:39:47.190Z",
   "items": {
     "problem:193": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-07T23:18:05.188Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:41": {
+      "kind": "problem",
+      "id": "41",
+      "title": "Simple Convolutional 2D Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/41",
+      "path": "problems/0041-simple-convolutional-2d-layer",
+      "first_solved_at": "2026-12-07T23:39:46.427Z",
+      "last_pushed_at": "2026-12-07T23:39:46.427Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
