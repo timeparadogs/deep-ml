@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:24:59.931Z",
+  "generated_at": "2026-12-08T07:32:08.207Z",
   "items": {
     "problem:193": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-08T00:24:59.050Z",
       "language": "python",
       "lines": 62
+    },
+    "problem:912": {
+      "kind": "problem",
+      "id": "912",
+      "title": "Gradient Accumulation Over Micro-Batches",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/912",
+      "path": "problems/0912-gradient-accumulation-over-micro-batches",
+      "first_solved_at": "2026-12-08T07:32:07.386Z",
+      "last_pushed_at": "2026-12-08T07:32:07.386Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
