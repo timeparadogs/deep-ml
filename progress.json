@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:42:13.796Z",
+  "generated_at": "2026-12-14T06:30:40.394Z",
   "items": {
     "problem:193": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-11T18:42:12.377Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:65": {
+      "kind": "problem",
+      "id": "65",
+      "title": "Implement Compressed Row Sparse Matrix (CSR) Format Conversion",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/65",
+      "path": "problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion",
+      "first_solved_at": "2026-12-14T06:30:39.520Z",
+      "last_pushed_at": "2026-12-14T06:30:39.520Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
